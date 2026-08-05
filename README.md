@@ -1,5 +1,4 @@
-## Hi there 👋
-# 👋 Hi, I'm Mohd Zaid
+## 👋 Hi, I'm Mohd Zaid
 - 🎓 Computer Science student passionate about AI and software development.
 - 🌱 Currently learning Python, JavaScript, React, backend development, and modern web technologies.
 
