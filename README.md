@@ -1,4 +1,7 @@
 ## Hi there 👋
+# 👋 Hi, I'm Mohd Zaid
+- 🎓 Computer Science student passionate about AI and software development.
+- 🌱 Currently learning Python, JavaScript, React, backend development, and modern web technologies.
 
 <!--
 **MohdZaid001/MohdZaid001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
