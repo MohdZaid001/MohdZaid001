@@ -1,7 +1,7 @@
 ## 👋 Hi, I'm Mohd Zaid
-- 🎓 Computer Science student passionate about AI and software development.
-- ⚡ Skilled in Unity Game Development, Python, Html, CSS, and JavaScript.
-- 🌱 Currently learning Flutter, React, backend development, and modern web technologies.
+- 🎓 Computer Science student passionate about AI, software development and entrepreneurship.
+- ⚡ Skilled in Unity Game Development, Python, Html, CSS, Flutter, Dart and JavaScript.
+- 🌱 Currently learning React, backend development, and modern web technologies.
 
 <!--
 **MohdZaid001/MohdZaid001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
