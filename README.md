@@ -6,76 +6,54 @@
 [![Email](https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zaidj2148@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohdZaid001?tab=repositories)
 
-**Building software that solves real problems. Learning by shipping.**
+**Building software that solves real problems. Interested in entrepreneurship**
 
 </div>
 
 ## About me
 
-I'm a Computer Science undergraduate at Lovely Professional University, India, with an interest in mobile applications, web development, multiplayer systems and open-source software.
+I'm a B-tech Computer Science Engineering student at Lovely Professional University, India, interest in mobile applications, web development, and open-source software.
 
-I started exploring game development in 2022 and have since expanded into application development, backend integration and user-centered product design. I enjoy turning ideas into working software, debugging complex problems and understanding how systems work beyond the interface.
+I started exploring game development and web apps in 2020 then app development in 2022 in android studio after that i have going into application development, backend integration and user-centered product design. I enjoy turning ideas into working software, debugging complex problems and understanding how systems work beyond the interface.
 
-- **Currently building:** Mobile and web applications with practical use cases.
-- **Currently learning:** React, backend engineering, data structures and algorithms.
-- **Open source:** Contributing to community projects and preparing for Google Summer of Code 2027.
+- **Currently building:** Mobile application to launch my startup.
 - **Long-term goal:** Build useful technology products and grow as a software engineer and entrepreneur.
 
-## Selected public projects
+## 🛠️ Technical Toolkit
 
-| Project | What it does | Technology |
-| :--- | :--- | :--- |
-| [HostelCare](https://github.com/MohdZaid001/HostelCare) | Hostel and mess service management platform connecting student feedback with service improvement. | JavaScript |
-| [Muvio](https://github.com/MohdZaid001/Muvio) | Hybrid movie recommendation system combining LLMs with a custom recommendation pipeline. | Python, AI |
-| [Talk](https://github.com/MohdZaid001/Talk) | Real-time chat application with authentication, Firestore and dark mode. | Flutter, Firebase |
-| [SkillSync](https://github.com/MohdZaid001/SkillSync) | Hackathon project developed for Dev Storm at LPU. | Web development |
-| [Image Editor](https://github.com/MohdZaid001/Image_Editor) | Browser-based photo editing application. | JavaScript |
+**Programming Languages & Web Technologies**
 
-## Additional engineering projects
+<img src="https://skillicons.dev/icons?i=py,js,dart,cs,java,cpp,html,css&theme=dark" alt="Programming Languages" />
 
-| Project | Engineering focus |
-| :--- | :--- |
-| **FixIt** | Flutter service-discovery and booking application with Supabase, user roles and state management. |
-| **LPU Navigator** | Interactive campus information system with searchable buildings, rooms and facilities, designed around student needs. |
-| **Multi Player Ground (MPG)** | 2D multiplayer game originally developed in 2022; revisited with Unity 6 and Photon PUN networking. |
-| **BuildTogether** | Collaborative frontend coursework using HTML, CSS and JavaScript. |
+**Frameworks & Application Development**
 
-## Technical toolkit
+<img src="https://skillicons.dev/icons?i=flutter,react,unity&theme=dark" alt="Application Development" />
 
-**Languages**
+**Databases & Backend Services**
 
-<img src="https://skillicons.dev/icons?i=py,js,dart,cs,java,cpp,html,css&theme=dark" alt="Python, JavaScript, Dart, C sharp, Java, C plus plus, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=supabase,firebase&theme=dark" alt="Backend Services" />
 
-**Application development & data**
+`SQL` · `Relational Databases`
 
-<img src="https://skillicons.dev/icons?i=flutter,unity,supabase,firebase&theme=dark" alt="Flutter, Unity, Supabase, Firebase" />
+**Developer Tools & IDEs**
 
-**Developer tools**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio&theme=dark" alt="Developer Tools" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma&theme=dark" alt="Git, GitHub, VS Code, Android Studio, Figma" />
+**UI/UX, 3D Modelling & Creative Design**
 
-**Exploring:** React · Node.js · Express · FastAPI · SQL
+<img src="https://skillicons.dev/icons?i=figma,blender,ps,pr&theme=dark" alt="Design Tools" />
 
-## Open source & growth
+<img src="https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white" />
+<img src="https://img.shields.io/badge/SketchUp-005F9E?style=flat-square&logo=sketchup&logoColor=white" />
 
-I am developing my open-source workflow through issue investigation, code changes, pull requests and feedback from maintainers.
+**Productivity & Documentation**
 
-[Explore my public pull requests](https://github.com/pulls?q=is%3Apr+author%3AMohdZaid001+-user%3AMohdZaid001) · [Explore my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AMohdZaid001+-user%3AMohdZaid001)
+<img src="https://skillicons.dev/icons?i=notion&theme=dark" alt="Notion" />
 
-## Education & achievements
+**Currently Exploring**
 
-- **B.Tech in Computer Science and Engineering** — Lovely Professional University, 2026–present.
-- Selected for the LPU Engage Python learning program.
-- Participated in Dev Storm hackathon at LPU.
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Currently Exploring" />
 
-## GitHub activity
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MohdZaid001&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdZaid001&layout=compact&theme=github_dark&hide_border=true" alt="Repository language distribution" />
-<br />
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohdZaid001&bg_color=0d1117&color=93c5fd&line=3b82f6&point=ffffff&hide_border=true&area=true" alt="GitHub contribution activity" />
-</div>
 
 ## Let's connect
 
