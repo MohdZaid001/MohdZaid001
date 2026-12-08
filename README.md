@@ -23,7 +23,7 @@ I started exploring game development and web apps in 2020 then app development i
 
 **Programming Languages & Web Technologies**
 
-<img src="https://skillicons.dev/icons?i=py,js,dart,cs,java,cpp,html,css&theme=dark" alt="Programming Languages" />
+<img src="https://skillicons.dev/icons?i=py,js,dart,cs,java,html,css&theme=dark" alt="Programming Languages" />
 
 **Frameworks & Application Development**
 
